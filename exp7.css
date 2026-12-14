@@ -1,0 +1,28 @@
+.alpha{
+    background-color: aqua;
+    padding:6px 10px;
+    margin-right: 5px;
+    display: inline-block;
+}
+#alpha{
+    border:1px solid #333;
+    padding: 10px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    
+}
+.sigma{
+    display: block;
+    background-color: #e0e0e0;
+    text-align: center;
+    padding: 15px;
+    margin-bottom: 15px;
+    font-size:18px;
+
+}
+.bravo{
+    background-color: green;
+    padding:6px 10px;
+    margin-right:5px;
+    margin-top:10px;
+    display:inline-block;
+}
